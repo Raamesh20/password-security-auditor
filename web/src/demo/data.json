@@ -1,0 +1,3047 @@
+{
+ "audit": {
+  "health": 60,
+  "accounts": [
+   {
+    "id": 0,
+    "name": "Inbox Mail",
+    "host": "inboxmail.example",
+    "username": "maya@inboxmail.example",
+    "category": "email",
+    "category_label": "Email",
+    "score": 5,
+    "band": "leaked",
+    "band_label": "Leaked",
+    "length": 11,
+    "breach": "found",
+    "breach_count": 2672,
+    "reused": true,
+    "similar": true,
+    "reach": 16,
+    "risk": 100
+   },
+   {
+    "id": 1,
+    "name": "Harbour Bank",
+    "host": "harbourbank.example",
+    "username": "maya@inboxmail.example",
+    "category": "money",
+    "category_label": "Money",
+    "score": 5,
+    "band": "leaked",
+    "band_label": "Leaked",
+    "length": 12,
+    "breach": "found",
+    "breach_count": 1115,
+    "reused": false,
+    "similar": true,
+    "reach": 16,
+    "risk": 100
+   },
+   {
+    "id": 2,
+    "name": "Shopnest",
+    "host": "shopnest.example",
+    "username": "maya@inboxmail.example",
+    "category": "shopping",
+    "category_label": "Shopping",
+    "score": 5,
+    "band": "leaked",
+    "band_label": "Leaked",
+    "length": 11,
+    "breach": "found",
+    "breach_count": 2672,
+    "reused": true,
+    "similar": true,
+    "reach": 16,
+    "risk": 100
+   },
+   {
+    "id": 3,
+    "name": "Trailbook Social",
+    "host": "trailbook-social.example",
+    "username": "maya@inboxmail.example",
+    "category": "social",
+    "category_label": "Social",
+    "score": 5,
+    "band": "leaked",
+    "band_label": "Leaked",
+    "length": 11,
+    "breach": "found",
+    "breach_count": 2672,
+    "reused": true,
+    "similar": true,
+    "reach": 16,
+    "risk": 100
+   },
+   {
+    "id": 4,
+    "name": "Pixelgram Social",
+    "host": "pixelgram-social.example",
+    "username": "mayalim",
+    "category": "social",
+    "category_label": "Social",
+    "score": 19,
+    "band": "very_weak",
+    "band_label": "Very weak",
+    "length": 13,
+    "breach": "not_found",
+    "breach_count": 0,
+    "reused": false,
+    "similar": true,
+    "reach": 16,
+    "risk": 57
+   },
+   {
+    "id": 5,
+    "name": "Coinwallet",
+    "host": "coinwallet.example",
+    "username": "maya@inboxmail.example",
+    "category": "money",
+    "category_label": "Money",
+    "score": 100,
+    "band": "very_strong",
+    "band_label": "Very strong",
+    "length": 22,
+    "breach": "not_found",
+    "breach_count": 0,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 0
+   },
+   {
+    "id": 6,
+    "name": "Northwork Cloud",
+    "host": "cloud.northwork.example",
+    "username": "maya.lim@northwork.example",
+    "category": "work",
+    "category_label": "Work and cloud",
+    "score": 53,
+    "band": "fair",
+    "band_label": "Fair",
+    "length": 14,
+    "breach": "not_found",
+    "breach_count": 0,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 10
+   },
+   {
+    "id": 7,
+    "name": "Codeforge",
+    "host": "codeforge.example",
+    "username": "mayalim",
+    "category": "other",
+    "category_label": "Other",
+    "score": 100,
+    "band": "very_strong",
+    "band_label": "Very strong",
+    "length": 24,
+    "breach": "not_found",
+    "breach_count": 0,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 0
+   },
+   {
+    "id": 8,
+    "name": "Streamly",
+    "host": "streamly.example",
+    "username": "maya@inboxmail.example",
+    "category": "other",
+    "category_label": "Other",
+    "score": 5,
+    "band": "leaked",
+    "band_label": "Leaked",
+    "length": 10,
+    "breach": "found",
+    "breach_count": 823887,
+    "reused": true,
+    "similar": false,
+    "reach": 2,
+    "risk": 69
+   },
+   {
+    "id": 9,
+    "name": "Tunebox",
+    "host": "tunebox.example",
+    "username": "maya@inboxmail.example",
+    "category": "other",
+    "category_label": "Other",
+    "score": 5,
+    "band": "leaked",
+    "band_label": "Leaked",
+    "length": 10,
+    "breach": "found",
+    "breach_count": 823887,
+    "reused": true,
+    "similar": false,
+    "reach": 2,
+    "risk": 69
+   },
+   {
+    "id": 10,
+    "name": "Quickbite",
+    "host": "quickbite.example",
+    "username": "maya@inboxmail.example",
+    "category": "other",
+    "category_label": "Other",
+    "score": 5,
+    "band": "leaked",
+    "band_label": "Leaked",
+    "length": 10,
+    "breach": "found",
+    "breach_count": 823887,
+    "reused": true,
+    "similar": false,
+    "reach": 2,
+    "risk": 69
+   },
+   {
+    "id": 11,
+    "name": "Grocer Market",
+    "host": "grocer-market.example",
+    "username": "maya@inboxmail.example",
+    "category": "shopping",
+    "category_label": "Shopping",
+    "score": 5,
+    "band": "leaked",
+    "band_label": "Leaked",
+    "length": 12,
+    "breach": "found",
+    "breach_count": 30430,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 50
+   },
+   {
+    "id": 12,
+    "name": "Old Forum",
+    "host": "oldforum.example",
+    "username": "maya_l",
+    "category": "other",
+    "category_label": "Other",
+    "score": 5,
+    "band": "leaked",
+    "band_label": "Leaked",
+    "length": 9,
+    "breach": "found",
+    "breach_count": 13871745,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 45
+   },
+   {
+    "id": 13,
+    "name": "Game Den",
+    "host": "gameden.example",
+    "username": "mayaplays",
+    "category": "other",
+    "category_label": "Other",
+    "score": 5,
+    "band": "leaked",
+    "band_label": "Leaked",
+    "length": 11,
+    "breach": "found",
+    "breach_count": 6,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 45
+   },
+   {
+    "id": 14,
+    "name": "Flyaway",
+    "host": "flyaway.example",
+    "username": "maya@inboxmail.example",
+    "category": "other",
+    "category_label": "Other",
+    "score": 100,
+    "band": "very_strong",
+    "band_label": "Very strong",
+    "length": 38,
+    "breach": "not_found",
+    "breach_count": 0,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 0
+   },
+   {
+    "id": 15,
+    "name": "City University",
+    "host": "portal.cityuniversity.example",
+    "username": "s2104417",
+    "category": "work",
+    "category_label": "Work and cloud",
+    "score": 47,
+    "band": "fair",
+    "band_label": "Fair",
+    "length": 11,
+    "breach": "not_found",
+    "breach_count": 0,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 10
+   },
+   {
+    "id": 16,
+    "name": "Clinic Portal",
+    "host": "clinic.example",
+    "username": "maya@inboxmail.example",
+    "category": "other",
+    "category_label": "Other",
+    "score": 92,
+    "band": "very_strong",
+    "band_label": "Very strong",
+    "length": 18,
+    "breach": "not_found",
+    "breach_count": 0,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 0
+   },
+   {
+    "id": 17,
+    "name": "Book Store",
+    "host": "bookstore.example",
+    "username": "maya@inboxmail.example",
+    "category": "shopping",
+    "category_label": "Shopping",
+    "score": 42,
+    "band": "fair",
+    "band_label": "Fair",
+    "length": 17,
+    "breach": "not_found",
+    "breach_count": 0,
+    "reused": false,
+    "similar": true,
+    "reach": 1,
+    "risk": 21
+   },
+   {
+    "id": 18,
+    "name": "Shoe Store",
+    "host": "shoestore.example",
+    "username": "maya@inboxmail.example",
+    "category": "shopping",
+    "category_label": "Shopping",
+    "score": 61,
+    "band": "strong",
+    "band_label": "Strong",
+    "length": 17,
+    "breach": "not_found",
+    "breach_count": 0,
+    "reused": false,
+    "similar": true,
+    "reach": 1,
+    "risk": 13
+   },
+   {
+    "id": 19,
+    "name": "Backup Mail",
+    "host": "backupmail.example",
+    "username": "maya.backup@backupmail.example",
+    "category": "email",
+    "category_label": "Email",
+    "score": 100,
+    "band": "very_strong",
+    "band_label": "Very strong",
+    "length": 44,
+    "breach": "not_found",
+    "breach_count": 0,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 0
+   },
+   {
+    "id": 20,
+    "name": "Photo Vault",
+    "host": "photovault.example",
+    "username": "maya@inboxmail.example",
+    "category": "other",
+    "category_label": "Other",
+    "score": 100,
+    "band": "very_strong",
+    "band_label": "Very strong",
+    "length": 20,
+    "breach": "not_found",
+    "breach_count": 0,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 0
+   },
+   {
+    "id": 21,
+    "name": "Weather Plus",
+    "host": "weatherplus.example",
+    "username": "maya@inboxmail.example",
+    "category": "other",
+    "category_label": "Other",
+    "score": 5,
+    "band": "leaked",
+    "band_label": "Leaked",
+    "length": 11,
+    "breach": "found",
+    "breach_count": 3196,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 45
+   },
+   {
+    "id": 22,
+    "name": "Ride Now",
+    "host": "ridenow.example",
+    "username": "maya@inboxmail.example",
+    "category": "other",
+    "category_label": "Other",
+    "score": 100,
+    "band": "very_strong",
+    "band_label": "Very strong",
+    "length": 20,
+    "breach": "not_found",
+    "breach_count": 0,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 0
+   },
+   {
+    "id": 23,
+    "name": "Smart Home",
+    "host": "smarthome.example",
+    "username": "maya",
+    "category": "other",
+    "category_label": "Other",
+    "score": 5,
+    "band": "leaked",
+    "band_label": "Leaked",
+    "length": 9,
+    "breach": "found",
+    "breach_count": 1139035,
+    "reused": false,
+    "similar": false,
+    "reach": 0,
+    "risk": 45
+   }
+  ],
+  "plan": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   4,
+   11,
+   12,
+   13,
+   21,
+   23,
+   17,
+   18,
+   6,
+   15
+  ],
+  "links": {
+   "same": [
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     8,
+     9,
+     10
+    ]
+   ],
+   "similar": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "resets": [
+    {
+     "inbox": 0,
+     "accounts": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      9,
+      10,
+      11,
+      14,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "total": 24,
+   "skipped": 0,
+   "leaked": 12,
+   "breach_unknown": 0,
+   "breach_skipped": 0,
+   "reused": 6,
+   "similar": 7,
+   "weak": 1,
+   "worst_reach": 16
+  },
+  "model": {
+   "leaked": 50,
+   "reused": 25,
+   "similar": 12,
+   "band": {
+    "leaked": 0,
+    "very_weak": 30,
+    "weak": 20,
+    "fair": 8,
+    "strong": 0,
+    "very_strong": 0
+   },
+   "reach_each": 1,
+   "reach_max": 15,
+   "category": {
+    "email": 1.5,
+    "money": 1.4,
+    "work": 1.2,
+    "social": 1.0,
+    "shopping": 1.0,
+    "other": 0.9
+   }
+  }
+ },
+ "auditReport": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Password audit report</title><style>\n:root{color-scheme:light}\nbody{font:15px/1.55 \"Segoe UI\",system-ui,sans-serif;color:#1d2420;background:#fff;margin:0}\nmain{max-width:880px;margin:0 auto;padding:48px 32px}\nh1{font-size:30px;line-height:1.2;margin:0 0 4px}h2{font-size:19px;margin:36px 0 10px}\n.meta{color:#58635d;margin:0 0 28px}.score{font-size:52px;font-weight:700;line-height:1}\n.facts{display:flex;flex-wrap:wrap;gap:12px 36px;padding:20px 0;border-block:1px solid #cfd8d2}\n.facts b{display:block;font-size:24px}table{width:100%;border-collapse:collapse}\nth,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #dde4df;vertical-align:top}\nth{font-size:13px;color:#58635d}tr{break-inside:avoid}.bad{color:#a4262c;font-weight:600}\n.good{color:#1c6b45;font-weight:600}\n@media print{main{padding:0}}\n</style></head><body><main><h1>Password audit report</h1><p class='meta'>27 December 2026. Passwords are not included in this file.</p><p><span class='score'>60</span> out of 100</p><div class='facts'><div><b>24</b>accounts checked</div><div><b>12</b>with leaked passwords</div><div><b>6</b>sharing a password</div><div><b>7</b>using variations</div><div><b>1</b>weak but not leaked</div></div><h2>Fix these first</h2><table><thead><tr><th>#</th><th>Account</th><th>Type</th><th>Risk</th><th>Why</th><th>Accounts it exposes</th></tr></thead><tbody><tr><td>1</td><td>Inbox Mail<br><small>m***@inboxmail.example</small></td><td>Email</td><td>100</td><td>Seen 2,672 times in leaks; used on more than one account; a variation of another password</td><td>16</td></tr><tr><td>2</td><td>Harbour Bank<br><small>m***@inboxmail.example</small></td><td>Money</td><td>100</td><td>Seen 1,115 times in leaks; a variation of another password</td><td>16</td></tr><tr><td>3</td><td>Shopnest<br><small>m***@inboxmail.example</small></td><td>Shopping</td><td>100</td><td>Seen 2,672 times in leaks; used on more than one account; a variation of another password</td><td>16</td></tr><tr><td>4</td><td>Trailbook Social<br><small>m***@inboxmail.example</small></td><td>Social</td><td>100</td><td>Seen 2,672 times in leaks; used on more than one account; a variation of another password</td><td>16</td></tr><tr><td>5</td><td>Streamly<br><small>m***@inboxmail.example</small></td><td>Other</td><td>69</td><td>Seen 823,887 times in leaks; used on more than one account</td><td>2</td></tr><tr><td>6</td><td>Tunebox<br><small>m***@inboxmail.example</small></td><td>Other</td><td>69</td><td>Seen 823,887 times in leaks; used on more than one account</td><td>2</td></tr><tr><td>7</td><td>Quickbite<br><small>m***@inboxmail.example</small></td><td>Other</td><td>69</td><td>Seen 823,887 times in leaks; used on more than one account</td><td>2</td></tr><tr><td>8</td><td>Pixelgram Social<br><small>m***</small></td><td>Social</td><td>57</td><td>A variation of another password; very weak against guessing</td><td>16</td></tr><tr><td>9</td><td>Grocer Market<br><small>m***@inboxmail.example</small></td><td>Shopping</td><td>50</td><td>Seen 30,430 times in leaks</td><td>0</td></tr><tr><td>10</td><td>Old Forum<br><small>m***</small></td><td>Other</td><td>45</td><td>Seen 13,871,745 times in leaks</td><td>0</td></tr><tr><td>11</td><td>Game Den<br><small>m***</small></td><td>Other</td><td>45</td><td>Seen 6 times in leaks</td><td>0</td></tr><tr><td>12</td><td>Weather Plus<br><small>m***@inboxmail.example</small></td><td>Other</td><td>45</td><td>Seen 3,196 times in leaks</td><td>0</td></tr><tr><td>13</td><td>Smart Home<br><small>m***</small></td><td>Other</td><td>45</td><td>Seen 1,139,035 times in leaks</td><td>0</td></tr><tr><td>14</td><td>Book Store<br><small>m***@inboxmail.example</small></td><td>Shopping</td><td>21</td><td>A variation of another password; fair against guessing</td><td>1</td></tr><tr><td>15</td><td>Shoe Store<br><small>m***@inboxmail.example</small></td><td>Shopping</td><td>13</td><td>A variation of another password</td><td>1</td></tr><tr><td>16</td><td>Northwork Cloud<br><small>m***@northwork.example</small></td><td>Work and cloud</td><td>10</td><td>Fair against guessing</td><td>0</td></tr><tr><td>17</td><td>City University<br><small>s***</small></td><td>Work and cloud</td><td>10</td><td>Fair against guessing</td><td>0</td></tr></tbody></table><h2>How to read this</h2><p>Risk combines leaks, reuse, variations and guessability, then counts email and money accounts more heavily. The weights are judgement calls. Leak data comes from Have I Been Pwned. A password missing from it is not proven safe.</p></main></body></html>",
+ "checks": [
+  {
+   "password": "P@ssw0rd123!",
+   "byCards": {
+    "1": {
+     "score": 5,
+     "band": "leaked",
+     "guesses_log10": 6.0,
+     "length": 12,
+     "segments": [
+      {
+       "start": 0,
+       "end": 8,
+       "kind": "substitution",
+       "explanation": "On the list of most used passwords, with symbol swaps that cracking tools undo"
+      },
+      {
+       "start": 8,
+       "end": 12,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      }
+     ],
+     "advice": [
+      "Stop using this password everywhere. Attackers already have it.",
+      "Use a password manager to create a random one, or join five random words.",
+      "Go longer. NIST asks for 15 or more characters without a second factor.",
+      "Swapping letters for symbols (a to @) adds almost nothing."
+     ],
+     "label": "Leaked",
+     "breach": {
+      "status": "found",
+      "count": 30430
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 36000000.0,
+       "display": "1 year"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 5006.7901611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 199.7287619047619,
+       "display": "3 minutes"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 1437.5,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 695.6521739130435,
+       "display": "11 minutes"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 14761.3905,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 67.74429549844915,
+       "display": "1 minute"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 21975500000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 4.550522172419285e-05,
+       "display": "Instantly"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 164100000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 6.0938452163315055e-06,
+       "display": "Instantly"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 288500000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 3.466204506065858e-06,
+       "display": "Instantly"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "10": {
+     "score": 5,
+     "band": "leaked",
+     "guesses_log10": 6.0,
+     "length": 12,
+     "segments": [
+      {
+       "start": 0,
+       "end": 8,
+       "kind": "substitution",
+       "explanation": "On the list of most used passwords, with symbol swaps that cracking tools undo"
+      },
+      {
+       "start": 8,
+       "end": 12,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      }
+     ],
+     "advice": [
+      "Stop using this password everywhere. Attackers already have it.",
+      "Use a password manager to create a random one, or join five random words.",
+      "Go longer. NIST asks for 15 or more characters without a second factor.",
+      "Swapping letters for symbols (a to @) adds almost nothing."
+     ],
+     "label": "Leaked",
+     "breach": {
+      "status": "found",
+      "count": 30430
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 36000000.0,
+       "display": "1 year"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 50067.901611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 19.97287619047619,
+       "display": "19 seconds"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 14375.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 69.56521739130434,
+       "display": "1 minute"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 147613.905,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 6.774429549844915,
+       "display": "6 seconds"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 219755000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 4.550522172419285e-06,
+       "display": "Instantly"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 1641000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 6.093845216331505e-07,
+       "display": "Instantly"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 2885000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 3.4662045060658576e-07,
+       "display": "Instantly"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "100": {
+     "score": 5,
+     "band": "leaked",
+     "guesses_log10": 6.0,
+     "length": 12,
+     "segments": [
+      {
+       "start": 0,
+       "end": 8,
+       "kind": "substitution",
+       "explanation": "On the list of most used passwords, with symbol swaps that cracking tools undo"
+      },
+      {
+       "start": 8,
+       "end": 12,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      }
+     ],
+     "advice": [
+      "Stop using this password everywhere. Attackers already have it.",
+      "Use a password manager to create a random one, or join five random words.",
+      "Go longer. NIST asks for 15 or more characters without a second factor.",
+      "Swapping letters for symbols (a to @) adds almost nothing."
+     ],
+     "label": "Leaked",
+     "breach": {
+      "status": "found",
+      "count": 30430
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 36000000.0,
+       "display": "1 year"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 500679.01611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 1.997287619047619,
+       "display": "1 second"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 143750.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 6.956521739130435,
+       "display": "6 seconds"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 1476139.05,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 0.6774429549844915,
+       "display": "Instantly"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 2197550000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 4.5505221724192853e-07,
+       "display": "Instantly"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 16410000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 6.093845216331506e-08,
+       "display": "Instantly"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 28850000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 3.466204506065858e-08,
+       "display": "Instantly"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "1000": {
+     "score": 5,
+     "band": "leaked",
+     "guesses_log10": 6.0,
+     "length": 12,
+     "segments": [
+      {
+       "start": 0,
+       "end": 8,
+       "kind": "substitution",
+       "explanation": "On the list of most used passwords, with symbol swaps that cracking tools undo"
+      },
+      {
+       "start": 8,
+       "end": 12,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      }
+     ],
+     "advice": [
+      "Stop using this password everywhere. Attackers already have it.",
+      "Use a password manager to create a random one, or join five random words.",
+      "Go longer. NIST asks for 15 or more characters without a second factor.",
+      "Swapping letters for symbols (a to @) adds almost nothing."
+     ],
+     "label": "Leaked",
+     "breach": {
+      "status": "found",
+      "count": 30430
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 36000000.0,
+       "display": "1 year"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 5006790.1611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 0.1997287619047619,
+       "display": "Instantly"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 1437500.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 0.6956521739130435,
+       "display": "Instantly"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 14761390.5,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 0.06774429549844915,
+       "display": "Instantly"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 21975500000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 4.550522172419285e-08,
+       "display": "Instantly"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 164100000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 6.093845216331505e-09,
+       "display": "Instantly"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 288500000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 3.4662045060658578e-09,
+       "display": "Instantly"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    }
+   }
+  },
+  {
+   "password": "Summer2026!",
+   "byCards": {
+    "1": {
+     "score": 5,
+     "band": "leaked",
+     "guesses_log10": 7.44,
+     "length": 11,
+     "segments": [
+      {
+       "start": 0,
+       "end": 6,
+       "kind": "word",
+       "explanation": "On the list of most used passwords"
+      },
+      {
+       "start": 6,
+       "end": 11,
+       "kind": "random",
+       "explanation": "No known pattern"
+      }
+     ],
+     "advice": [
+      "Stop using this password everywhere. Attackers already have it.",
+      "Use a password manager to create a random one, or join five random words.",
+      "Go longer. NIST asks for 15 or more characters without a second factor."
+     ],
+     "label": "Leaked",
+     "breach": {
+      "status": "found",
+      "count": 150
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 991522333.2017409,
+       "display": "31 years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 5006.7901611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 5500.986889202903,
+       "display": "1 hour"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 1437.5,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 19159.851849309,
+       "display": "5 hours"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 14761.3905,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 1865.8328314925136,
+       "display": "31 minutes"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 21975500000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 0.0012533178782453956,
+       "display": "Instantly"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 164100000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 0.00016783843408520226,
+       "display": "Instantly"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 288500000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 9.546719942246686e-05,
+       "display": "Instantly"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "10": {
+     "score": 5,
+     "band": "leaked",
+     "guesses_log10": 7.44,
+     "length": 11,
+     "segments": [
+      {
+       "start": 0,
+       "end": 6,
+       "kind": "word",
+       "explanation": "On the list of most used passwords"
+      },
+      {
+       "start": 6,
+       "end": 11,
+       "kind": "random",
+       "explanation": "No known pattern"
+      }
+     ],
+     "advice": [
+      "Stop using this password everywhere. Attackers already have it.",
+      "Use a password manager to create a random one, or join five random words.",
+      "Go longer. NIST asks for 15 or more characters without a second factor."
+     ],
+     "label": "Leaked",
+     "breach": {
+      "status": "found",
+      "count": 150
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 991522333.2017409,
+       "display": "31 years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 50067.901611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 550.0986889202902,
+       "display": "9 minutes"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 14375.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 1915.9851849309002,
+       "display": "31 minutes"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 147613.905,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 186.58328314925134,
+       "display": "3 minutes"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 219755000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 0.00012533178782453956,
+       "display": "Instantly"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 1641000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 1.6783843408520224e-05,
+       "display": "Instantly"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 2885000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 9.546719942246686e-06,
+       "display": "Instantly"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "100": {
+     "score": 5,
+     "band": "leaked",
+     "guesses_log10": 7.44,
+     "length": 11,
+     "segments": [
+      {
+       "start": 0,
+       "end": 6,
+       "kind": "word",
+       "explanation": "On the list of most used passwords"
+      },
+      {
+       "start": 6,
+       "end": 11,
+       "kind": "random",
+       "explanation": "No known pattern"
+      }
+     ],
+     "advice": [
+      "Stop using this password everywhere. Attackers already have it.",
+      "Use a password manager to create a random one, or join five random words.",
+      "Go longer. NIST asks for 15 or more characters without a second factor."
+     ],
+     "label": "Leaked",
+     "breach": {
+      "status": "found",
+      "count": 150
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 991522333.2017409,
+       "display": "31 years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 500679.01611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 55.009868892029026,
+       "display": "55 seconds"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 143750.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 191.59851849309,
+       "display": "3 minutes"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 1476139.05,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 18.658328314925136,
+       "display": "18 seconds"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 2197550000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 1.2533178782453955e-05,
+       "display": "Instantly"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 16410000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 1.6783843408520224e-06,
+       "display": "Instantly"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 28850000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 9.546719942246687e-07,
+       "display": "Instantly"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "1000": {
+     "score": 5,
+     "band": "leaked",
+     "guesses_log10": 7.44,
+     "length": 11,
+     "segments": [
+      {
+       "start": 0,
+       "end": 6,
+       "kind": "word",
+       "explanation": "On the list of most used passwords"
+      },
+      {
+       "start": 6,
+       "end": 11,
+       "kind": "random",
+       "explanation": "No known pattern"
+      }
+     ],
+     "advice": [
+      "Stop using this password everywhere. Attackers already have it.",
+      "Use a password manager to create a random one, or join five random words.",
+      "Go longer. NIST asks for 15 or more characters without a second factor."
+     ],
+     "label": "Leaked",
+     "breach": {
+      "status": "found",
+      "count": 150
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 991522333.2017409,
+       "display": "31 years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 5006790.1611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 5.500986889202903,
+       "display": "5 seconds"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 1437500.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 19.159851849309,
+       "display": "19 seconds"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 14761390.5,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 1.8658328314925134,
+       "display": "1 second"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 21975500000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 1.2533178782453956e-06,
+       "display": "Instantly"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 164100000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 1.6783843408520226e-07,
+       "display": "Instantly"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 288500000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 9.546719942246687e-08,
+       "display": "Instantly"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    }
+   }
+  },
+  {
+   "password": "maya-loves-tea",
+   "byCards": {
+    "1": {
+     "score": 67,
+     "band": "strong",
+     "guesses_log10": 12.45,
+     "length": 14,
+     "segments": [
+      {
+       "start": 0,
+       "end": 5,
+       "kind": "random",
+       "explanation": "No known pattern"
+      },
+      {
+       "start": 5,
+       "end": 10,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 10,
+       "end": 14,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      }
+     ],
+     "advice": [
+      "Go longer. NIST asks for 15 or more characters without a second factor."
+     ],
+     "label": "Strong",
+     "breach": {
+      "status": "not_found",
+      "count": 0
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 101461785525520.17,
+       "display": "3 million years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 5006.7901611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 562912133.4349622,
+       "display": "17 years"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 1437.5,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 1960614213.05353,
+       "display": "62 years"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 14761.3905,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 190929366.12336415,
+       "display": "6 years"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 21975500000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 128.25114019086934,
+       "display": "2 minutes"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 164100000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 17.174789343476228,
+       "display": "17 seconds"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 288500000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 9.769091616167936,
+       "display": "9 seconds"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "10": {
+     "score": 67,
+     "band": "strong",
+     "guesses_log10": 12.45,
+     "length": 14,
+     "segments": [
+      {
+       "start": 0,
+       "end": 5,
+       "kind": "random",
+       "explanation": "No known pattern"
+      },
+      {
+       "start": 5,
+       "end": 10,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 10,
+       "end": 14,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      }
+     ],
+     "advice": [
+      "Go longer. NIST asks for 15 or more characters without a second factor."
+     ],
+     "label": "Strong",
+     "breach": {
+      "status": "not_found",
+      "count": 0
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 101461785525520.17,
+       "display": "3 million years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 50067.901611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 56291213.34349621,
+       "display": "1 year"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 14375.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 196061421.305353,
+       "display": "6 years"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 147613.905,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 19092936.612336416,
+       "display": "7 months"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 219755000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 12.825114019086934,
+       "display": "12 seconds"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 1641000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 1.7174789343476229,
+       "display": "1 second"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 2885000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 0.9769091616167935,
+       "display": "Instantly"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "100": {
+     "score": 67,
+     "band": "strong",
+     "guesses_log10": 12.45,
+     "length": 14,
+     "segments": [
+      {
+       "start": 0,
+       "end": 5,
+       "kind": "random",
+       "explanation": "No known pattern"
+      },
+      {
+       "start": 5,
+       "end": 10,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 10,
+       "end": 14,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      }
+     ],
+     "advice": [
+      "Go longer. NIST asks for 15 or more characters without a second factor."
+     ],
+     "label": "Strong",
+     "breach": {
+      "status": "not_found",
+      "count": 0
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 101461785525520.17,
+       "display": "3 million years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 500679.01611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 5629121.334349621,
+       "display": "2 months"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 143750.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 19606142.130535297,
+       "display": "7 months"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 1476139.05,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 1909293.6612336412,
+       "display": "22 days"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 2197550000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 1.2825114019086934,
+       "display": "1 second"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 16410000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 0.1717478934347623,
+       "display": "Instantly"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 28850000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 0.09769091616167935,
+       "display": "Instantly"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "1000": {
+     "score": 67,
+     "band": "strong",
+     "guesses_log10": 12.45,
+     "length": 14,
+     "segments": [
+      {
+       "start": 0,
+       "end": 5,
+       "kind": "random",
+       "explanation": "No known pattern"
+      },
+      {
+       "start": 5,
+       "end": 10,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 10,
+       "end": 14,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      }
+     ],
+     "advice": [
+      "Go longer. NIST asks for 15 or more characters without a second factor."
+     ],
+     "label": "Strong",
+     "breach": {
+      "status": "not_found",
+      "count": 0
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 101461785525520.17,
+       "display": "3 million years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 5006790.1611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 562912.1334349621,
+       "display": "6 days"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 1437500.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 1960614.2130535298,
+       "display": "22 days"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 14761390.5,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 190929.36612336413,
+       "display": "2 days"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 21975500000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 0.12825114019086933,
+       "display": "Instantly"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 164100000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 0.01717478934347623,
+       "display": "Instantly"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 288500000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 0.009769091616167935,
+       "display": "Instantly"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    }
+   }
+  },
+  {
+   "password": "correct horse battery staple",
+   "byCards": {
+    "1": {
+     "score": 5,
+     "band": "leaked",
+     "guesses_log10": 20.33,
+     "length": 28,
+     "segments": [
+      {
+       "start": 0,
+       "end": 7,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 7,
+       "end": 14,
+       "kind": "random",
+       "explanation": "No known pattern"
+      },
+      {
+       "start": 14,
+       "end": 21,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 21,
+       "end": 22,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      },
+      {
+       "start": 22,
+       "end": 28,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      }
+     ],
+     "advice": [
+      "Stop using this password everywhere. Attackers already have it.",
+      "Use a password manager to create a random one, or join five random words."
+     ],
+     "label": "Leaked",
+     "breach": {
+      "status": "found",
+      "count": 391
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 7.696663522208005e+21,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 5006.7901611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 4.270125211355969e+16,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 1437.5,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 1.4872779753058947e+17,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 14761.3905,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 1.4483473555572042e+16,
+       "display": "458 million years"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 21975500000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 9728843892.071732,
+       "display": "308 years"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 164100000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 1302841005.1811235,
+       "display": "41 years"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 288500000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 741061382.8430585,
+       "display": "23 years"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "10": {
+     "score": 5,
+     "band": "leaked",
+     "guesses_log10": 20.33,
+     "length": 28,
+     "segments": [
+      {
+       "start": 0,
+       "end": 7,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 7,
+       "end": 14,
+       "kind": "random",
+       "explanation": "No known pattern"
+      },
+      {
+       "start": 14,
+       "end": 21,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 21,
+       "end": 22,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      },
+      {
+       "start": 22,
+       "end": 28,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      }
+     ],
+     "advice": [
+      "Stop using this password everywhere. Attackers already have it.",
+      "Use a password manager to create a random one, or join five random words."
+     ],
+     "label": "Leaked",
+     "breach": {
+      "status": "found",
+      "count": 391
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 7.696663522208005e+21,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 50067.901611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 4270125211355968.5,
+       "display": "135 million years"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 14375.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 1.4872779753058946e+16,
+       "display": "471 million years"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 147613.905,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 1448347355557204.2,
+       "display": "45 million years"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 219755000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 972884389.2071732,
+       "display": "30 years"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 1641000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 130284100.51811235,
+       "display": "4 years"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 2885000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 74106138.28430584,
+       "display": "2 years"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "100": {
+     "score": 5,
+     "band": "leaked",
+     "guesses_log10": 20.33,
+     "length": 28,
+     "segments": [
+      {
+       "start": 0,
+       "end": 7,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 7,
+       "end": 14,
+       "kind": "random",
+       "explanation": "No known pattern"
+      },
+      {
+       "start": 14,
+       "end": 21,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 21,
+       "end": 22,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      },
+      {
+       "start": 22,
+       "end": 28,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      }
+     ],
+     "advice": [
+      "Stop using this password everywhere. Attackers already have it.",
+      "Use a password manager to create a random one, or join five random words."
+     ],
+     "label": "Leaked",
+     "breach": {
+      "status": "found",
+      "count": 391
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 7.696663522208005e+21,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 500679.01611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 427012521135596.9,
+       "display": "13 million years"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 143750.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 1487277975305894.8,
+       "display": "47 million years"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 1476139.05,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 144834735555720.4,
+       "display": "4 million years"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 2197550000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 97288438.92071733,
+       "display": "3 years"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 16410000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 13028410.051811235,
+       "display": "4 months"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 28850000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 7410613.828430585,
+       "display": "2 months"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "1000": {
+     "score": 5,
+     "band": "leaked",
+     "guesses_log10": 20.33,
+     "length": 28,
+     "segments": [
+      {
+       "start": 0,
+       "end": 7,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 7,
+       "end": 14,
+       "kind": "random",
+       "explanation": "No known pattern"
+      },
+      {
+       "start": 14,
+       "end": 21,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 21,
+       "end": 22,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      },
+      {
+       "start": 22,
+       "end": 28,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      }
+     ],
+     "advice": [
+      "Stop using this password everywhere. Attackers already have it.",
+      "Use a password manager to create a random one, or join five random words."
+     ],
+     "label": "Leaked",
+     "breach": {
+      "status": "found",
+      "count": 391
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 7.696663522208005e+21,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 5006790.1611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 42701252113559.69,
+       "display": "1 million years"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 1437500.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 148727797530589.47,
+       "display": "4 million years"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 14761390.5,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 14483473555572.041,
+       "display": "458 thousand years"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 21975500000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 9728843.892071733,
+       "display": "3 months"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 164100000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 1302841.0051811235,
+       "display": "15 days"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 288500000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 741061.3828430584,
+       "display": "8 days"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    }
+   }
+  },
+  {
+   "password": "velvet-tractor-mosaic-plank-orbit",
+   "byCards": {
+    "1": {
+     "score": 100,
+     "band": "very_strong",
+     "guesses_log10": 26.46,
+     "length": 33,
+     "segments": [
+      {
+       "start": 0,
+       "end": 6,
+       "kind": "word",
+       "explanation": "On the list of most used passwords"
+      },
+      {
+       "start": 6,
+       "end": 7,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      },
+      {
+       "start": 7,
+       "end": 14,
+       "kind": "word",
+       "explanation": "On the list of most used passwords"
+      },
+      {
+       "start": 14,
+       "end": 15,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      },
+      {
+       "start": 15,
+       "end": 21,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 21,
+       "end": 28,
+       "kind": "random",
+       "explanation": "No known pattern"
+      },
+      {
+       "start": 28,
+       "end": 33,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      }
+     ],
+     "advice": [
+      "Good password. Use it for one account only."
+     ],
+     "label": "Very strong",
+     "breach": {
+      "status": "not_found",
+      "count": 0
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 1.0382513411255803e+28,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 5006.7901611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 5.760240414138076e+22,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 1437.5,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 2.00628278478373e+23,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 14761.3905,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 1.9537668237464563e+22,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 21975500000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 1.3123849300933364e+16,
+       "display": "415 million years"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 164100000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 1757484157907746.2,
+       "display": "55 million years"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 288500000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 999664299177335.0,
+       "display": "31 million years"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "10": {
+     "score": 100,
+     "band": "very_strong",
+     "guesses_log10": 26.46,
+     "length": 33,
+     "segments": [
+      {
+       "start": 0,
+       "end": 6,
+       "kind": "word",
+       "explanation": "On the list of most used passwords"
+      },
+      {
+       "start": 6,
+       "end": 7,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      },
+      {
+       "start": 7,
+       "end": 14,
+       "kind": "word",
+       "explanation": "On the list of most used passwords"
+      },
+      {
+       "start": 14,
+       "end": 15,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      },
+      {
+       "start": 15,
+       "end": 21,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 21,
+       "end": 28,
+       "kind": "random",
+       "explanation": "No known pattern"
+      },
+      {
+       "start": 28,
+       "end": 33,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      }
+     ],
+     "advice": [
+      "Good password. Use it for one account only."
+     ],
+     "label": "Very strong",
+     "breach": {
+      "status": "not_found",
+      "count": 0
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 1.0382513411255803e+28,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 50067.901611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 5.760240414138076e+21,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 14375.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 2.00628278478373e+22,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 147613.905,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 1.9537668237464563e+21,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 219755000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 1312384930093336.5,
+       "display": "41 million years"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 1641000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 175748415790774.62,
+       "display": "5 million years"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 2885000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 99966429917733.5,
+       "display": "3 million years"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "100": {
+     "score": 100,
+     "band": "very_strong",
+     "guesses_log10": 26.46,
+     "length": 33,
+     "segments": [
+      {
+       "start": 0,
+       "end": 6,
+       "kind": "word",
+       "explanation": "On the list of most used passwords"
+      },
+      {
+       "start": 6,
+       "end": 7,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      },
+      {
+       "start": 7,
+       "end": 14,
+       "kind": "word",
+       "explanation": "On the list of most used passwords"
+      },
+      {
+       "start": 14,
+       "end": 15,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      },
+      {
+       "start": 15,
+       "end": 21,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 21,
+       "end": 28,
+       "kind": "random",
+       "explanation": "No known pattern"
+      },
+      {
+       "start": 28,
+       "end": 33,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      }
+     ],
+     "advice": [
+      "Good password. Use it for one account only."
+     ],
+     "label": "Very strong",
+     "breach": {
+      "status": "not_found",
+      "count": 0
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 1.0382513411255803e+28,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 500679.01611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 5.760240414138076e+20,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 143750.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 2.0062827847837297e+21,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 1476139.05,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 1.9537668237464565e+20,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 2197550000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 131238493009333.64,
+       "display": "4 million years"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 16410000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 17574841579077.463,
+       "display": "556 thousand years"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 28850000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 9996642991773.35,
+       "display": "316 thousand years"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    },
+    "1000": {
+     "score": 100,
+     "band": "very_strong",
+     "guesses_log10": 26.46,
+     "length": 33,
+     "segments": [
+      {
+       "start": 0,
+       "end": 6,
+       "kind": "word",
+       "explanation": "On the list of most used passwords"
+      },
+      {
+       "start": 6,
+       "end": 7,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      },
+      {
+       "start": 7,
+       "end": 14,
+       "kind": "word",
+       "explanation": "On the list of most used passwords"
+      },
+      {
+       "start": 14,
+       "end": 15,
+       "kind": "short",
+       "explanation": "Too short to slow an attacker down"
+      },
+      {
+       "start": 15,
+       "end": 21,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      },
+      {
+       "start": 21,
+       "end": 28,
+       "kind": "random",
+       "explanation": "No known pattern"
+      },
+      {
+       "start": 28,
+       "end": 33,
+       "kind": "word",
+       "explanation": "A dictionary word"
+      }
+     ],
+     "advice": [
+      "Good password. Use it for one account only."
+     ],
+     "label": "Very strong",
+     "breach": {
+      "status": "not_found",
+      "count": 0
+     },
+     "attack": [
+      {
+       "id": "online",
+       "name": "Guessing on the login page",
+       "guesses_per_second": 0.027777777777777776,
+       "basis": "assumed",
+       "note": "Assumes the site allows 100 tries an hour",
+       "seconds": 1.0382513411255803e+28,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "argon2id",
+       "name": "Argon2id (64 MiB, 3 passes)",
+       "guesses_per_second": 5006790.1611328125,
+       "basis": "calculated",
+       "note": "Upper limit set by the card's memory speed, not a benchmark",
+       "seconds": 5.7602404141380755e+19,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "bcrypt",
+       "name": "bcrypt (cost 12)",
+       "guesses_per_second": 1437500.0,
+       "basis": "scaled",
+       "note": "Scaled from the cost 5 benchmark",
+       "seconds": 2.0062827847837296e+20,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "pbkdf2",
+       "name": "PBKDF2-SHA256 (600,000 rounds)",
+       "guesses_per_second": 14761390.5,
+       "basis": "scaled",
+       "note": "Scaled from the 999 round benchmark",
+       "seconds": 1.9537668237464564e+19,
+       "display": "Over a billion years"
+      },
+      {
+       "id": "sha256",
+       "name": "SHA-256, unsuitable for passwords",
+       "guesses_per_second": 21975500000000.0,
+       "basis": "measured",
+       "note": "Built for speed, which helps the attacker",
+       "seconds": 13123849300933.365,
+       "display": "415 thousand years"
+      },
+      {
+       "id": "md5",
+       "name": "MD5, long broken",
+       "guesses_per_second": 164100000000000.0,
+       "basis": "measured",
+       "note": "Still found in old databases",
+       "seconds": 1757484157907.746,
+       "display": "55 thousand years"
+      },
+      {
+       "id": "ntlm",
+       "name": "NTLM, used by Windows",
+       "guesses_per_second": 288500000000000.0,
+       "basis": "measured",
+       "note": "What an attacker gets from a stolen Windows domain",
+       "seconds": 999664299177.335,
+       "display": "31 thousand years"
+      }
+     ],
+     "speed_source": "https://gist.github.com/Chick3nman/32e662a5bb63bc4f51b847bb422222fd"
+    }
+   }
+  }
+ ],
+ "policies": [
+  {
+   "findings": [
+    {
+     "id": "min_length",
+     "title": "Minimum length",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": false,
+     "why": "Passwords used without a second factor need at least 15 characters.",
+     "fix": "Raise the minimum from 8 to 15."
+    },
+    {
+     "id": "max_length",
+     "title": "Maximum length",
+     "level": "SHOULD",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Allow at least 64 characters so passphrases fit.",
+     "fix": null
+    },
+    {
+     "id": "composition",
+     "title": "No forced character types",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": false,
+     "why": "Rules like one capital and one symbol lead to predictable passwords.",
+     "fix": "Remove the character rules and rely on length and a blocklist."
+    },
+    {
+     "id": "expiry",
+     "title": "No routine expiry",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": false,
+     "why": "Regular changes push people to small variations. Change only after a compromise.",
+     "fix": "Stop routine expiry and force a change when there is evidence of a leak."
+    },
+    {
+     "id": "blocklist",
+     "title": "Leaked password blocklist",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": false,
+     "why": "New passwords must be compared with known common and leaked ones.",
+     "fix": "Check new passwords against a breach list such as Have I Been Pwned."
+    },
+    {
+     "id": "hints",
+     "title": "No public hints",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "A hint shown before sign-in helps the attacker as much as the owner.",
+     "fix": null
+    },
+    {
+     "id": "questions",
+     "title": "No security questions",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Answers can often be found or guessed.",
+     "fix": null
+    },
+    {
+     "id": "paste",
+     "title": "Password managers can paste",
+     "level": "SHOULD",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Blocking paste makes password managers harder to use.",
+     "fix": null
+    },
+    {
+     "id": "characters",
+     "title": "Spaces and Unicode accepted",
+     "level": "SHOULD",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "People should be able to use spaces and any language.",
+     "fix": null
+    },
+    {
+     "id": "whole",
+     "title": "Whole password is checked",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Cutting a password short silently weakens it.",
+     "fix": null
+    },
+    {
+     "id": "rate_limit",
+     "title": "Failed attempts are limited",
+     "level": "SHALL",
+     "section": "3.2.2",
+     "passed": false,
+     "why": "Allow no more than 100 failed attempts in a row on one account.",
+     "fix": "Limit failed attempts, with growing delays before a lock."
+    },
+    {
+     "id": "storage",
+     "title": "Stored with a slow, salted hash",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": false,
+     "why": "Stored passwords must resist guessing after a database is stolen.",
+     "fix": "Move to Argon2id, bcrypt, scrypt or PBKDF2 with a salt for each password."
+    }
+   ],
+   "passed": 6,
+   "total": 12,
+   "failed_required": 6,
+   "failed_recommended": 0,
+   "source": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+  },
+  {
+   "findings": [
+    {
+     "id": "min_length",
+     "title": "Minimum length",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Passwords used with a second factor need at least 8 characters.",
+     "fix": null
+    },
+    {
+     "id": "max_length",
+     "title": "Maximum length",
+     "level": "SHOULD",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Allow at least 64 characters so passphrases fit.",
+     "fix": null
+    },
+    {
+     "id": "composition",
+     "title": "No forced character types",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": false,
+     "why": "Rules like one capital and one symbol lead to predictable passwords.",
+     "fix": "Remove the character rules and rely on length and a blocklist."
+    },
+    {
+     "id": "expiry",
+     "title": "No routine expiry",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Regular changes push people to small variations. Change only after a compromise.",
+     "fix": null
+    },
+    {
+     "id": "blocklist",
+     "title": "Leaked password blocklist",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": false,
+     "why": "New passwords must be compared with known common and leaked ones.",
+     "fix": "Check new passwords against a breach list such as Have I Been Pwned."
+    },
+    {
+     "id": "hints",
+     "title": "No public hints",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "A hint shown before sign-in helps the attacker as much as the owner.",
+     "fix": null
+    },
+    {
+     "id": "questions",
+     "title": "No security questions",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Answers can often be found or guessed.",
+     "fix": null
+    },
+    {
+     "id": "paste",
+     "title": "Password managers can paste",
+     "level": "SHOULD",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Blocking paste makes password managers harder to use.",
+     "fix": null
+    },
+    {
+     "id": "characters",
+     "title": "Spaces and Unicode accepted",
+     "level": "SHOULD",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "People should be able to use spaces and any language.",
+     "fix": null
+    },
+    {
+     "id": "whole",
+     "title": "Whole password is checked",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Cutting a password short silently weakens it.",
+     "fix": null
+    },
+    {
+     "id": "rate_limit",
+     "title": "Failed attempts are limited",
+     "level": "SHALL",
+     "section": "3.2.2",
+     "passed": true,
+     "why": "Allow no more than 100 failed attempts in a row on one account.",
+     "fix": null
+    },
+    {
+     "id": "storage",
+     "title": "Stored with a slow, salted hash",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Stored passwords must resist guessing after a database is stolen.",
+     "fix": null
+    }
+   ],
+   "passed": 10,
+   "total": 12,
+   "failed_required": 2,
+   "failed_recommended": 0,
+   "source": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+  },
+  {
+   "findings": [
+    {
+     "id": "min_length",
+     "title": "Minimum length",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Passwords used without a second factor need at least 15 characters.",
+     "fix": null
+    },
+    {
+     "id": "max_length",
+     "title": "Maximum length",
+     "level": "SHOULD",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Allow at least 64 characters so passphrases fit.",
+     "fix": null
+    },
+    {
+     "id": "composition",
+     "title": "No forced character types",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Rules like one capital and one symbol lead to predictable passwords.",
+     "fix": null
+    },
+    {
+     "id": "expiry",
+     "title": "No routine expiry",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Regular changes push people to small variations. Change only after a compromise.",
+     "fix": null
+    },
+    {
+     "id": "blocklist",
+     "title": "Leaked password blocklist",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "New passwords must be compared with known common and leaked ones.",
+     "fix": null
+    },
+    {
+     "id": "hints",
+     "title": "No public hints",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "A hint shown before sign-in helps the attacker as much as the owner.",
+     "fix": null
+    },
+    {
+     "id": "questions",
+     "title": "No security questions",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Answers can often be found or guessed.",
+     "fix": null
+    },
+    {
+     "id": "paste",
+     "title": "Password managers can paste",
+     "level": "SHOULD",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Blocking paste makes password managers harder to use.",
+     "fix": null
+    },
+    {
+     "id": "characters",
+     "title": "Spaces and Unicode accepted",
+     "level": "SHOULD",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "People should be able to use spaces and any language.",
+     "fix": null
+    },
+    {
+     "id": "whole",
+     "title": "Whole password is checked",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Cutting a password short silently weakens it.",
+     "fix": null
+    },
+    {
+     "id": "rate_limit",
+     "title": "Failed attempts are limited",
+     "level": "SHALL",
+     "section": "3.2.2",
+     "passed": true,
+     "why": "Allow no more than 100 failed attempts in a row on one account.",
+     "fix": null
+    },
+    {
+     "id": "storage",
+     "title": "Stored with a slow, salted hash",
+     "level": "SHALL",
+     "section": "3.1.1.2",
+     "passed": true,
+     "why": "Stored passwords must resist guessing after a database is stolen.",
+     "fix": null
+    }
+   ],
+   "passed": 12,
+   "total": 12,
+   "failed_required": 0,
+   "failed_recommended": 0,
+   "source": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+  }
+ ],
+ "policyReports": [
+  "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Password policy review</title><style>\n:root{color-scheme:light}\nbody{font:15px/1.55 \"Segoe UI\",system-ui,sans-serif;color:#1d2420;background:#fff;margin:0}\nmain{max-width:880px;margin:0 auto;padding:48px 32px}\nh1{font-size:30px;line-height:1.2;margin:0 0 4px}h2{font-size:19px;margin:36px 0 10px}\n.meta{color:#58635d;margin:0 0 28px}.score{font-size:52px;font-weight:700;line-height:1}\n.facts{display:flex;flex-wrap:wrap;gap:12px 36px;padding:20px 0;border-block:1px solid #cfd8d2}\n.facts b{display:block;font-size:24px}table{width:100%;border-collapse:collapse}\nth,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #dde4df;vertical-align:top}\nth{font-size:13px;color:#58635d}tr{break-inside:avoid}.bad{color:#a4262c;font-weight:600}\n.good{color:#1c6b45;font-weight:600}\n@media print{main{padding:0}}\n</style></head><body><main><h1>Password policy review</h1><p class='meta'>27 December 2026. Compared with NIST SP 800-63B-4.</p><p><span class='score'>6</span> of 12 checks met</p><p>6 required and 0 recommended items are not met.</p><table><thead><tr><th>Result</th><th>Check</th><th>Why it matters</th><th>What to change</th></tr></thead><tbody><tr><td class='bad'>Does not meet</td><td>Minimum length<br><small>SHALL, section 3.1.1.2</small></td><td>Passwords used without a second factor need at least 15 characters.</td><td>Raise the minimum from 8 to 15.</td></tr><tr><td class='bad'>Does not meet</td><td>No forced character types<br><small>SHALL, section 3.1.1.2</small></td><td>Rules like one capital and one symbol lead to predictable passwords.</td><td>Remove the character rules and rely on length and a blocklist.</td></tr><tr><td class='bad'>Does not meet</td><td>No routine expiry<br><small>SHALL, section 3.1.1.2</small></td><td>Regular changes push people to small variations. Change only after a compromise.</td><td>Stop routine expiry and force a change when there is evidence of a leak.</td></tr><tr><td class='bad'>Does not meet</td><td>Leaked password blocklist<br><small>SHALL, section 3.1.1.2</small></td><td>New passwords must be compared with known common and leaked ones.</td><td>Check new passwords against a breach list such as Have I Been Pwned.</td></tr><tr><td class='bad'>Does not meet</td><td>Failed attempts are limited<br><small>SHALL, section 3.2.2</small></td><td>Allow no more than 100 failed attempts in a row on one account.</td><td>Limit failed attempts, with growing delays before a lock.</td></tr><tr><td class='bad'>Does not meet</td><td>Stored with a slow, salted hash<br><small>SHALL, section 3.1.1.2</small></td><td>Stored passwords must resist guessing after a database is stolen.</td><td>Move to Argon2id, bcrypt, scrypt or PBKDF2 with a salt for each password.</td></tr><tr><td class='good'>Meets</td><td>No public hints<br><small>SHALL, section 3.1.1.2</small></td><td>A hint shown before sign-in helps the attacker as much as the owner.</td><td></td></tr><tr><td class='good'>Meets</td><td>No security questions<br><small>SHALL, section 3.1.1.2</small></td><td>Answers can often be found or guessed.</td><td></td></tr><tr><td class='good'>Meets</td><td>Whole password is checked<br><small>SHALL, section 3.1.1.2</small></td><td>Cutting a password short silently weakens it.</td><td></td></tr><tr><td class='good'>Meets</td><td>Maximum length<br><small>SHOULD, section 3.1.1.2</small></td><td>Allow at least 64 characters so passphrases fit.</td><td></td></tr><tr><td class='good'>Meets</td><td>Password managers can paste<br><small>SHOULD, section 3.1.1.2</small></td><td>Blocking paste makes password managers harder to use.</td><td></td></tr><tr><td class='good'>Meets</td><td>Spaces and Unicode accepted<br><small>SHOULD, section 3.1.1.2</small></td><td>People should be able to use spaces and any language.</td><td></td></tr></tbody></table><h2>Scope</h2><p>This covers 12 password checks from the guideline. It is a self-review aid, not a certification. Source: https://pages.nist.gov/800-63-4/sp800-63b.html</p></main></body></html>",
+  "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Password policy review</title><style>\n:root{color-scheme:light}\nbody{font:15px/1.55 \"Segoe UI\",system-ui,sans-serif;color:#1d2420;background:#fff;margin:0}\nmain{max-width:880px;margin:0 auto;padding:48px 32px}\nh1{font-size:30px;line-height:1.2;margin:0 0 4px}h2{font-size:19px;margin:36px 0 10px}\n.meta{color:#58635d;margin:0 0 28px}.score{font-size:52px;font-weight:700;line-height:1}\n.facts{display:flex;flex-wrap:wrap;gap:12px 36px;padding:20px 0;border-block:1px solid #cfd8d2}\n.facts b{display:block;font-size:24px}table{width:100%;border-collapse:collapse}\nth,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #dde4df;vertical-align:top}\nth{font-size:13px;color:#58635d}tr{break-inside:avoid}.bad{color:#a4262c;font-weight:600}\n.good{color:#1c6b45;font-weight:600}\n@media print{main{padding:0}}\n</style></head><body><main><h1>Password policy review</h1><p class='meta'>27 December 2026. Compared with NIST SP 800-63B-4.</p><p><span class='score'>10</span> of 12 checks met</p><p>2 required and 0 recommended items are not met.</p><table><thead><tr><th>Result</th><th>Check</th><th>Why it matters</th><th>What to change</th></tr></thead><tbody><tr><td class='bad'>Does not meet</td><td>No forced character types<br><small>SHALL, section 3.1.1.2</small></td><td>Rules like one capital and one symbol lead to predictable passwords.</td><td>Remove the character rules and rely on length and a blocklist.</td></tr><tr><td class='bad'>Does not meet</td><td>Leaked password blocklist<br><small>SHALL, section 3.1.1.2</small></td><td>New passwords must be compared with known common and leaked ones.</td><td>Check new passwords against a breach list such as Have I Been Pwned.</td></tr><tr><td class='good'>Meets</td><td>Minimum length<br><small>SHALL, section 3.1.1.2</small></td><td>Passwords used with a second factor need at least 8 characters.</td><td></td></tr><tr><td class='good'>Meets</td><td>No routine expiry<br><small>SHALL, section 3.1.1.2</small></td><td>Regular changes push people to small variations. Change only after a compromise.</td><td></td></tr><tr><td class='good'>Meets</td><td>No public hints<br><small>SHALL, section 3.1.1.2</small></td><td>A hint shown before sign-in helps the attacker as much as the owner.</td><td></td></tr><tr><td class='good'>Meets</td><td>No security questions<br><small>SHALL, section 3.1.1.2</small></td><td>Answers can often be found or guessed.</td><td></td></tr><tr><td class='good'>Meets</td><td>Whole password is checked<br><small>SHALL, section 3.1.1.2</small></td><td>Cutting a password short silently weakens it.</td><td></td></tr><tr><td class='good'>Meets</td><td>Failed attempts are limited<br><small>SHALL, section 3.2.2</small></td><td>Allow no more than 100 failed attempts in a row on one account.</td><td></td></tr><tr><td class='good'>Meets</td><td>Stored with a slow, salted hash<br><small>SHALL, section 3.1.1.2</small></td><td>Stored passwords must resist guessing after a database is stolen.</td><td></td></tr><tr><td class='good'>Meets</td><td>Maximum length<br><small>SHOULD, section 3.1.1.2</small></td><td>Allow at least 64 characters so passphrases fit.</td><td></td></tr><tr><td class='good'>Meets</td><td>Password managers can paste<br><small>SHOULD, section 3.1.1.2</small></td><td>Blocking paste makes password managers harder to use.</td><td></td></tr><tr><td class='good'>Meets</td><td>Spaces and Unicode accepted<br><small>SHOULD, section 3.1.1.2</small></td><td>People should be able to use spaces and any language.</td><td></td></tr></tbody></table><h2>Scope</h2><p>This covers 12 password checks from the guideline. It is a self-review aid, not a certification. Source: https://pages.nist.gov/800-63-4/sp800-63b.html</p></main></body></html>",
+  "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Password policy review</title><style>\n:root{color-scheme:light}\nbody{font:15px/1.55 \"Segoe UI\",system-ui,sans-serif;color:#1d2420;background:#fff;margin:0}\nmain{max-width:880px;margin:0 auto;padding:48px 32px}\nh1{font-size:30px;line-height:1.2;margin:0 0 4px}h2{font-size:19px;margin:36px 0 10px}\n.meta{color:#58635d;margin:0 0 28px}.score{font-size:52px;font-weight:700;line-height:1}\n.facts{display:flex;flex-wrap:wrap;gap:12px 36px;padding:20px 0;border-block:1px solid #cfd8d2}\n.facts b{display:block;font-size:24px}table{width:100%;border-collapse:collapse}\nth,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid #dde4df;vertical-align:top}\nth{font-size:13px;color:#58635d}tr{break-inside:avoid}.bad{color:#a4262c;font-weight:600}\n.good{color:#1c6b45;font-weight:600}\n@media print{main{padding:0}}\n</style></head><body><main><h1>Password policy review</h1><p class='meta'>27 December 2026. Compared with NIST SP 800-63B-4.</p><p><span class='score'>12</span> of 12 checks met</p><p>0 required and 0 recommended items are not met.</p><table><thead><tr><th>Result</th><th>Check</th><th>Why it matters</th><th>What to change</th></tr></thead><tbody><tr><td class='good'>Meets</td><td>Minimum length<br><small>SHALL, section 3.1.1.2</small></td><td>Passwords used without a second factor need at least 15 characters.</td><td></td></tr><tr><td class='good'>Meets</td><td>No forced character types<br><small>SHALL, section 3.1.1.2</small></td><td>Rules like one capital and one symbol lead to predictable passwords.</td><td></td></tr><tr><td class='good'>Meets</td><td>No routine expiry<br><small>SHALL, section 3.1.1.2</small></td><td>Regular changes push people to small variations. Change only after a compromise.</td><td></td></tr><tr><td class='good'>Meets</td><td>Leaked password blocklist<br><small>SHALL, section 3.1.1.2</small></td><td>New passwords must be compared with known common and leaked ones.</td><td></td></tr><tr><td class='good'>Meets</td><td>No public hints<br><small>SHALL, section 3.1.1.2</small></td><td>A hint shown before sign-in helps the attacker as much as the owner.</td><td></td></tr><tr><td class='good'>Meets</td><td>No security questions<br><small>SHALL, section 3.1.1.2</small></td><td>Answers can often be found or guessed.</td><td></td></tr><tr><td class='good'>Meets</td><td>Whole password is checked<br><small>SHALL, section 3.1.1.2</small></td><td>Cutting a password short silently weakens it.</td><td></td></tr><tr><td class='good'>Meets</td><td>Failed attempts are limited<br><small>SHALL, section 3.2.2</small></td><td>Allow no more than 100 failed attempts in a row on one account.</td><td></td></tr><tr><td class='good'>Meets</td><td>Stored with a slow, salted hash<br><small>SHALL, section 3.1.1.2</small></td><td>Stored passwords must resist guessing after a database is stolen.</td><td></td></tr><tr><td class='good'>Meets</td><td>Maximum length<br><small>SHOULD, section 3.1.1.2</small></td><td>Allow at least 64 characters so passphrases fit.</td><td></td></tr><tr><td class='good'>Meets</td><td>Password managers can paste<br><small>SHOULD, section 3.1.1.2</small></td><td>Blocking paste makes password managers harder to use.</td><td></td></tr><tr><td class='good'>Meets</td><td>Spaces and Unicode accepted<br><small>SHOULD, section 3.1.1.2</small></td><td>People should be able to use spaces and any language.</td><td></td></tr></tbody></table><h2>Scope</h2><p>This covers 12 password checks from the guideline. It is a self-review aid, not a certification. Source: https://pages.nist.gov/800-63-4/sp800-63b.html</p></main></body></html>"
+ ]
+}
