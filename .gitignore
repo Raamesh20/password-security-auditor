@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Web
+node_modules/
+web/dist-demo/
+.pytest_tmp/
+
+# Password exports must never be committed
+*.csv
+!src/pwaudit/data/sample_vault.csv
